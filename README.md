@@ -51,45 +51,6 @@ Example Output:
 <img width="800" height="400" alt="20250725_hobo_data_temp" src="https://github.com/user-attachments/assets/84a10b33-115a-4c9c-afc2-725466f0c5a4" />
 
 
-
-
-
-
-
-
-
-
-📁 File Organization
-bash
-Copy
-Edit
-data/
-├── raw/
-│   ├── toc/      ← TOC .csv/.txt files
-│   └── hobo/     ← HOBO logger files
-
-experiments/
-└── exploratory/Efe/images/  ← Plots and HTML outputs
-
-figures/
-├── toc_calibration_curve.png
-├── sample_horizon_plot.png
-└── hobo_temp_plot.png
-Running the Code
-TOC Standard Curve:
-
-bash
-Copy
-Edit
-python main.py
-
-HOBO Temperature Visualization:
-
-bash
-Copy
-Edit
-python hobo_data_plotter.py
-
 Future Development
 1. Merging HOBO and TOC timelines to detect heat-related carbon shifts
 
