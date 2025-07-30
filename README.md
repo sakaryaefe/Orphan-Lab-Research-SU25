@@ -1,5 +1,6 @@
-*SURF 2025 – TOC & HOBO Data Analysis Toolkit
-**This repository contains Python scripts developed during my Summer Undergraduate Research Fellowship (SURF) at Caltech. The goal is to support analysis of algal-microbial carbon sequestration experiments through automated processing of:
+SURF 2025 – TOC & HOBO Data Analysis Toolkit
+
+This repository contains Python scripts developed during my Summer Undergraduate Research Fellowship (SURF) at Caltech. The goal is to support analysis of algal-microbial carbon sequestration experiments through automated processing of:
 
 TOC analyzer data (for estimating total organic carbon)
 
