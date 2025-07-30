@@ -31,6 +31,7 @@ plotting.py
 - Y-axis: Peak Area, with optional overlay of ppm estimates
 
 Example Output:
+
 <img width="2000" height="1000" alt="bokeh_plot 32131321" src="https://github.com/user-attachments/assets/2995e79d-8d06-4e4d-bd1d-935e7d97088b" />
 
 <img width="2000" height="1000" alt="bokeh_plot 41234123123" src="https://github.com/user-attachments/assets/888ae4ed-6c62-4bd3-b79c-bb3fd70c469e" />
@@ -46,7 +47,15 @@ hobo_data_plotter.py
 - Useful for correlating environmental stress with TOC changes
 
 Example Output:
+
 <img width="800" height="400" alt="20250725_hobo_data_temp" src="https://github.com/user-attachments/assets/84a10b33-115a-4c9c-afc2-725466f0c5a4" />
+
+
+
+
+
+
+
 
 
 
