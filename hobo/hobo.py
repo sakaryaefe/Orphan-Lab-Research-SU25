@@ -2,7 +2,6 @@ import os
 import re
 import pandas as pd
 from datetime import datetime, timedelta
-
 from bokeh.plotting import figure
 from bokeh.models import ColumnDataSource
 from bokeh.palettes import Category10
